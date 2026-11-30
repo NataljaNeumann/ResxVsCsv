@@ -348,7 +348,7 @@ namespace ResxVsCsv
                             WriteWrappedText(
                                 Properties.Resources.ForTranslationWithLLM +
                                 "ResxVsCsv --directory <dir> --pattern <pattern> \r\n" +
-                                "  --translator llm --llmeurl <url> --llmmodel <model> [--apikey <key>] [--sortbyname yes]\r\n" +
+                                "  --translator llm --llmurl <url> --llmmodel <model> [--apikey <key>] [--sortbyname yes]\r\n" +
                                 "  [--defaultculture <culture>]");
 
 

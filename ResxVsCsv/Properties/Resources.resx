@@ -136,7 +136,7 @@
     <value>For translation with LibreTranslate: </value>
   </data>
   <data name="ForTranslationWithLLM" xml:space="preserve">
-    <value>For translation with LibreTranslate: </value>
+    <value>For translation with LLM: </value>
   </data>
   <data name="ForUpdatingResxFiles" xml:space="preserve">
     <value>For updating .Resx files: </value>

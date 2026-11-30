@@ -20,7 +20,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎the patttern for RESX files, e.g.:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎the translator for translation of missing RESX entries during transfer to CSV, e.g.:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎the translator for translation of missing RESX entries during transfer to CSV, e.g.:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎the key for translation API, e.g.:  ‎--apikey 012345XYZ‎
 
@@ -42,6 +42,8 @@
 
 ‎For translation with LibreTranslate:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎For translation with LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎For updating RESX files:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Do you need support?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -56,7 +58,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎le modèle pour les fichiers RESX, par exemple:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎le traducteur pour la traduction des entrées RESX manquantes lors du transfert vers CSV, par exemple:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎le traducteur pour la traduction des entrées RESX manquantes lors du transfert vers CSV, par exemple:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎la clé de l'API de traduction, par exemple:  ‎--apikey 012345XYZ‎
 
@@ -78,6 +80,8 @@
 
 ‎Pour la traduction avec «LibreTranslate»:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎Pour la traduction avec LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎Pour mettre à jour les fichiers RESX:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Avez-vous besoin de soutien?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -92,7 +96,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎el patrón para archivos RESX, por ejemplo:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎tel traductor para traducir las entradas RESX que faltan durante la transferencia a CSV, por ejemplo:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎tel traductor para traducir las entradas RESX que faltan durante la transferencia a CSV, por ejemplo:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎la clave para la API de traducción, p. ej.:  ‎--apikey 012345XYZ‎
 
@@ -114,6 +118,8 @@
 
 ‎Para traducir con "LibreTranslate":  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎Para traducir con LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎Para actualizar archivos RESX:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [¿Necesitas apoyo?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -128,7 +134,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎o padrão para arquivos RESX, por exemplo:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎o tradutor para tradução de entradas RESX ausentes durante a transferência para CSV, por exemplo:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎o tradutor para tradução de entradas RESX ausentes durante a transferência para CSV, por exemplo:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎a chave para a API de tradução, por exemplo:  ‎--apikey 012345XYZ‎
 
@@ -148,7 +154,9 @@
 
 ‎Para tradução com "Argos":  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;  --translator argos [--sortbyname yes]‎
 
-‎FPara tradução com "LibreTranslate":  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+‎Para tradução com "LibreTranslate":  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
+‎Para tradução com LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
 ‎Para atualizar arquivos RESX:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
@@ -164,7 +172,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎il modello per i file RESX, ad esempio:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎il traduttore per la traduzione delle voci RESX mancanti durante il trasferimento in CSV, ad esempio:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎il traduttore per la traduzione delle voci RESX mancanti durante il trasferimento in CSV, ad esempio:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎la chiave per l'API di traduzione, ad esempio:  ‎--apikey 012345XYZ‎
 
@@ -186,6 +194,8 @@
 
 ‎Per la traduzione con "LibreTranslate":  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎Per la traduzione con LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎Per aggiornare i file RESX:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Hai bisogno di supporto?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -200,7 +210,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎das Muster für RESX-Dateien, z.B.:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎der Übersetzer zur Übersetzung fehlender RESX-Einträge bei der Übertragung nach CSV, z.B.:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎der Übersetzer zur Übersetzung fehlender RESX-Einträge bei der Übertragung nach CSV, z.B.:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎der Schlüssel für die Übersetzungs-API, z.B.:  ‎--apikey 012345XYZ‎
 
@@ -222,6 +232,8 @@
 
 ‎Zur Übersetzung mit „LibreTranslate“:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎Zur Übersetzung mit LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎Zum Aktualisieren von RESX-Dateien:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Brauchen Sie Unterstützung?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -236,7 +248,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎шаблон для файлов RESX, например:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎переводчик для перевода недостающих записей RESX при переносе в CSV, например:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎переводчик для перевода недостающих записей RESX при переносе в CSV, например:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎ключ для API перевода, например:  ‎--apikey 012345XYZ‎
 
@@ -258,6 +270,8 @@
 
 ‎Для перевода с помощью «LibreTranslate»:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎Для перевода с помощью LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎Для обновления файлов RESX:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Вам нужна поддержка?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -272,7 +286,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎wzór dla plików RESX, np.:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎tłumacz do tłumaczenia brakujących wpisów RESX podczas przesyłania do CSV, np.:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎tłumacz do tłumaczenia brakujących wpisów RESX podczas przesyłania do CSV, np.:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎klucz do API tłumaczenia, np.:  ‎--apikey 012345XYZ‎
 
@@ -294,6 +308,8 @@
 
 ‎Do tłumaczenia za pomocą „LibreTranslate”:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎Do tłumaczenia za pomocą LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎Aby zaktualizować pliki RESX:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Czy potrzebujesz wsparcia?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -308,7 +324,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎το μοτίβο για αρχεία RESX, π.χ.  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎ο μεταφραστής για μετάφραση των καταχωρήσεων RESX που λείπουν κατά τη μεταφορά σε CSV, π.χ.  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎ο μεταφραστής για μετάφραση των καταχωρήσεων RESX που λείπουν κατά τη μεταφορά σε CSV, π.χ.  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎το κλειδί για το API μετάφρασης, π.χ.:  ‎--apikey 012345XYZ‎
 
@@ -330,6 +346,8 @@
 
 ‎Για μετάφραση με το "LibreTranslate":  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎Για μετάφραση με το LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎Για ενημέρωση αρχείων RESX:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Χρειάζεστε υποστήριξη;](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -344,7 +362,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎het patroon voor RESX-bestanden, bijvoorbeeld:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎de vertaler voor de vertaling van ontbrekende RESX-gegevens tijdens de overdracht naar CSV, bijvoorbeeld:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎de vertaler voor de vertaling van ontbrekende RESX-gegevens tijdens de overdracht naar CSV, bijvoorbeeld:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎de sleutel voor de vertaal-API, bijvoorbeeld:  ‎--apikey 012345XYZ‎
 
@@ -366,6 +384,8 @@
 
 ‎Voor vertaling met "LibreTranslate":  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎Voor vertaling met LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎Voor het bijwerken van RESX-bestanden:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Heeft u ondersteuning nodig?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -380,7 +400,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎mønsteret for RESX-filer, f.eks.:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎oversætteren til oversættelse af manglende RESX-poster under overførsel til CSV, f.eks.:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎oversætteren til oversættelse af manglende RESX-poster under overførsel til CSV, f.eks.:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎nøglen til oversættelses-API'en, f.eks.:  ‎--apikey 012345XYZ‎
 
@@ -402,6 +422,8 @@
 
 ‎Til oversættelse med "LibreTranslate":  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎Til oversættelse med LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎Til opdatering af RESX-filer:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Har du brug for støtte?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -416,7 +438,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎RESX-tiedostojen malli, esim.  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎kääntäjä puuttuvien RESX-merkintöjen kääntämiseen CSV-tiedostoon siirron aikana, esim.  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎kääntäjä puuttuvien RESX-merkintöjen kääntämiseen CSV-tiedostoon siirron aikana, esim.  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎käännösrajapinnan avain, esim.:  ‎--apikey 012345XYZ‎
 
@@ -438,6 +460,8 @@
 
 ‎Käännös sanalla "LibreTranslate":  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎Käännös sanalla LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎RESX-tiedostojen päivittäminen:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Tarvitsetko tukea?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -452,7 +476,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎mönstret för RESX-filer, t.ex.:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎översättaren för översättning av saknade RESX-poster under överföring till CSV, t.ex.:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎översättaren för översättning av saknade RESX-poster under överföring till CSV, t.ex.:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎nyckeln för översättnings-API:et, t.ex.:  ‎--apikey 012345XYZ‎
 
@@ -474,6 +498,8 @@
 
 ‎För översättning med "LibreTranslate":  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎För översättning med LLM:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎För att uppdatera RESX-filer:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Behöver du stöd?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -488,7 +514,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎RESX dosyaları için kalıp, örneğin:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎CSV'ye aktarım sırasında eksik RESX girişlerinin çevirisi için çevirmen, örneğin:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎CSV'ye aktarım sırasında eksik RESX girişlerinin çevirisi için çevirmen, örneğin:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎çeviri API'si için anahtar, örneğin:  ‎--apikey 012345XYZ‎
 
@@ -510,6 +536,8 @@
 
 ‎"LibreTranslate" ile çeviri için:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎LLM ile çeviri için:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎RESX dosyalarını güncellemek için:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [Desteğe mi ihtiyacınız var?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -524,7 +552,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎RESX 文件的模式，例如：  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎翻译器用于在传输到 CSV 期间翻译丢失的 RESX 条目，例如：  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎翻译器用于在传输到 CSV 期间翻译丢失的 RESX 条目，例如：  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎翻译 API 的键，例如：  ‎--apikey 012345XYZ‎
 
@@ -546,6 +574,8 @@
 
 ‎使用「LibreTranslate」进行翻译：  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎使用「LLM」进行翻译：  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎对于更新 RESX 文件：  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [您需要支持吗？](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -561,7 +591,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎RESX 檔案的模式，例如：  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎在傳輸到 CSV 期間翻譯遺失的 RESX 條目的翻譯器，例如：  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎在傳輸到 CSV 期間翻譯遺失的 RESX 條目的翻譯器，例如：  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎翻譯 API 的鍵，例如：  ‎--apikey 012345XYZ‎
 
@@ -583,6 +613,8 @@
 
 ‎對於使用「LibreTranslate」進行翻譯：  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎對於使用「LLM」進行翻譯：  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎對於更新 RESX 檔案：  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [您需要支援嗎？](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -597,7 +629,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎RESX ファイルのパターン、例:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎CSV への転送中に欠落している RESX エントリを翻訳するためのトランスレータ。例:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎CSV への転送中に欠落している RESX エントリを翻訳するためのトランスレータ。例:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎翻訳 API のキー、例:  ‎--apikey 012345XYZ‎
 
@@ -619,6 +651,8 @@
 
 ‎「LibreTranslate」による翻訳の場合:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎「LLM」による翻訳の場合:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎RESX ファイルを更新するには:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [サポートが必要ですか?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -633,7 +667,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎RESX 파일의 패턴, 예:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎CSV로 전송하는 동안 누락된 RESX 항목을 번역하기 위한 번역기, 예:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎CSV로 전송하는 동안 누락된 RESX 항목을 번역하기 위한 번역기, 예:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎번역 API의 키, 예:  ‎--apikey 012345XYZ‎
 
@@ -655,6 +689,8 @@
 
 ‎"LibreTranslate"를 사용한 번역:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
+‎LLM 를 사용한 번역:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
 ‎RESX 파일을 업데이트하려면:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
 [지원이 필요합니까?](https://github.com/NataljaNeumann/ResxVsCsv/issues)  
@@ -669,7 +705,7 @@
 
 ‎‎--pattern &lt;pattern&gt;‎RESX फ़ाइलों के लिए पैटर्न, उदाहरण:  ‎--pattern Resources.*resx‎
 
-‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos&gt;‎CSV में स्थानांतरण के दौरान गुम RESX प्रविष्टियों के अनुवाद के लिए अनुवादक, उदाहरण:  ‎--translator argos‎
+‎‎--translator &lt;google|microsoft|deepl|toptranslation|libretranslate|argos|llm&gt;‎CSV में स्थानांतरण के दौरान गुम RESX प्रविष्टियों के अनुवाद के लिए अनुवादक, उदाहरण:  ‎--translator argos‎
 
 ‎‎--apikey &lt;key&gt;‎अनुवाद API की कुंजी, उदाहरणार्थ:  ‎--apikey 012345XYZ‎
 
@@ -690,6 +726,8 @@
 ‎"Argos" के साथ अनुवाद के लिए:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;  --translator argos [--sortbyname yes]‎
 
 ‎"LibreTranslate" के साथ अनुवाद के लिए:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt; --translator libretranslate --libreurl &lt;url&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
+
+‎LLM के साथ अनुवाद के लिए:  ‎ResxVsCsv --directory &lt;dir&gt; --pattern &lt;pattern&gt;--translator llm --llmurl &lt;url&gt; --llmmodel &lt;model&gt; [--apikey &lt;key&gt;] [--sortbyname yes]‎
 
 ‎RESX फ़ाइलें अद्यतन करने के लिए:  ‎ResxVsCsv --directory &lt;dir&gt; --toresx &lt;resources.csv&gt; [--fixfonts yes]‎
 
